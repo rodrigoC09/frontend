@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+:root{
+    --colorPrimario: #000000;
+    --colorSecundario: #F6F6F6;
+    --colorTerciario: #22D4FD;
+    --colorHover: #272727;
+
+    --fuenteMontserrat: 'Montserrat', sans-serif;
+    --fuenteKrona: "Krona One",sans-serif;
+
+    --tamañoFuente24:1.5rem;
+}
+
+
+body{
+    background-color: var(--colorPrimario);
+    color: var(--colorSecundario);
+    box-sizing: border-box;
+}
+.header{
+    padding: 2% 0% 0% 15%; 
+}
+.header_menu{
+    
+    display: flex;
+    gap: 80px;
+}
+.header_menu_link{
+    font-family: var(--fuenteMontserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--colorTerciario);
+    text-decoration: none;
+}
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    padding: 6% 15%;
+    justify-content: space-between;
+    gap: 82px;
+}
+.presentacion_contenido{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.presentacion_contenido_titulo{
+    font-size: 2.25rem;
+    font-family: var(--fuenteKrona);
+
+}
+.titulo-destaque{
+    color: var(--colorTerciario);
+}
+.presentacion_contenido_texto{
+    font-family: var(--fuenteMontserrat);
+    font-size: var(--tamañoFuente24);
+}
+.presentacion_contenido_divicion{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+.presentacion_enlaces_subtitulos{
+    font-family: var(--fuenteKrona);
+    font-size: var(--tamañoFuente24);
+    font-weight: 400;
+
+
+}
+.presentacion_enlaces_link{
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;
+    font-family: var(--fuenteMontserrat);
+    font-size: var(--tamañoFuente24);
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--colorSecundario);
+    border: 2px solid var(--colorTerciario);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.presentacion_enlaces_link:hover{
+    background-color: var(--colorHover);
+}
+.presentacion_imagen{
+    width: 50%;
+}
+.footer{
+    background-color: var(--colorTerciario);
+    padding: 24px;
+    color: var(--colorPrimario);
+    text-align: center;
+    font-family: var(--fuenteMontserrat);
+    font-size: var(--tamañoFuente24);
+    font-weight: 400;
+}
+
+@media(max-width:1200px){
+
+    .header{
+        padding: 10%;
+    }
+    .header_menu{
+        justify-content: center;
+    }
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+    .presentacion_contenido{
+        width: auto;
+    }
+}
